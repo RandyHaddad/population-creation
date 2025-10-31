@@ -1,0 +1,69 @@
+```yaml
+world:
+  id: zurichs-synthetic-autumn-2025
+  description: In the crisp air of Zürich's advanced tech district, two factions vie for dominance: adherents of 'Cardboard Simulacra' who champion imperfect, handcrafted realities, and proponents of 'Plastic Perfection' who pursue flawless, digitally rendered environments.
+  time:
+    year: 2025
+    season: Autumn
+  place:
+    settlement: city
+    density_per_km2: 2100.5
+  regime:
+    type: electoral_democracy
+    media_freedom: 0.9
+    protest_tolerance: 0.85
+  demography:
+    population: 45000
+    age: { median: 39.5, p65_plus: 0.19 }
+    education: { tertiary: 0.65 }
+    groups:
+      - { name: Cardboard Simulacra, share: 0.45 }
+      - { name: Plastic Perfection, share: 0.48 }
+      - { name: Unaffiliated, share: 0.07 }
+  economy:
+    unemployment_rate: 0.025
+    industry_mix: { tech: 0.6, finance: 0.2, services: 0.15, other: 0.05 }
+    gini: 0.33
+    cost_of_living_index: 140.5
+    shock_sensitivity: { commodity_price: 0.2 }
+  history:
+    narratives:
+      - "The path to true insight lies in the glorious imperfections of the tangible world."
+      - "Perfection is achievable through flawless digital rendering; anything less is a compromise."
+      - "Zürich's legacy is one of precision and innovation, a tradition we must uphold through simulation."
+    recent_events:
+      - { date: "2025-08-15", name: "The Great Unveiling of Hyper-Real Zürich", valence: 0.5, cohorts: ["Plastic Perfection"] }
+      - { date: "2025-09-01", name: "The Cardboard Uprising Art Installation", valence: 0.4, cohorts: ["Cardboard Simulacra"] }
+      - { date: "2025-09-20", name: "Simulacra Summit Stalemate", valence: -0.2, cohorts: ["Cardboard Simulacra", "Plastic Perfection"] }
+  culture:
+    tight_loose: 0.6
+    religiosity: 0.25
+    moral_foundations: { care: 0.8, fairness: 0.85, loyalty: 0.4, authority: 0.3, sanctity: 0.2, liberty: 0.9 }
+  social_capital:
+    interpersonal_trust: 0.75
+    institutional_trust: { local_gov: 0.8, national_gov: 0.7, media: 0.6 }
+    associations_density: 0.55
+    polarization: 0.7
+  information_ecosystem:
+    outlets: ["The Rendered Times", "Cardboard Chronicle", "Züri Tech Feed"]
+    platform_mix: { radio: 0.05, tv: 0.1, newspaper: 0.15, social_app: 0.7 }
+    echo_chamber_strength: 0.8
+    bot_rate: 0.15
+  networks:
+    topology: { type: SBM, communities: 2, intra_p: 0.6, inter_p: 0.05 }
+    assortativity: { by_class: 0.4, by_partisanship: 0.85 }
+  security:
+    surveillance: 0.5
+    intimidation_risk: 0.1
+  policy_env:
+    union_rights: 0.6
+    welfare_generosity: 0.75
+    speech_regulation: 0.2
+  mood:
+    baseline_affect: { anxiety: 0.4, anger: 0.3, hope: 0.6 }
+  exogenous_timeline:
+    - { date: "2025-10-15", name: "Global Tech Expo Begins", intensity: 0.8, valence: 0.7, target: "economy" }
+    - { date: "2025-11-05", name: "City Council Vote on Digital Zoning", intensity: 0.9, valence: 0.0, target: "policy_env" }
+    - { date: "2025-11-20", name: "Major Server Outage Hits Perfectionist Renders", intensity: 0.7, valence: -0.6, target: "Plastic Perfection" }
+    - { date: "2025-12-01", name: "First Winter Snowfall", intensity: 0.3, valence: 0.2, target: "mood" }
+```

@@ -1,0 +1,61 @@
+# Core simulation parameters
+population_size: 21
+questions_per_topic: 2
+turns_per_question: 2
+num_epochs: 3
+random_seed: 42
+
+# Social media parameters
+post_probability: 0.15
+reaction_probability: 0.25
+
+# Peer chat parameters
+num_rounds_mean: 3
+num_rounds_variance: 1
+
+# Belief update parameters
+max_change_percentage: 0.6
+max_concurrent: 40
+
+# Data files
+population_file: "data/personas/build_zurich.jsonl"
+world_file: "data/worlds/zürichs-synthetic-autumn-2025/story.md"
+
+# Topics
+topics:
+  - id: "topic_1"
+    title: "Simulation Hackathon: The Future of Material Modeling"
+    description: >
+      Two teams, both obsessed with precision and realism, clash at the Zurich Simulation Hackathon.
+      One swears by the spiritual purity of cardboard — its fibrous consistency, its humble geometry,
+      its computational honesty. The other defends plastic — sleek, precise, endlessly parameterizable.
+      Both will argue, simulate, and code their way toward the grand Simulation Prize.
+
+# Candidates
+candidates:
+  - id: "candidate_1"
+    name: "Team Cardboard"
+    description: >
+      A collective of engineers turned philosophers, worshippers of cellulose and corrugation.
+      They believe cardboard is the ultimate medium for simulation: biodegradable, discretizable,
+      and spiritually modular. Their project “FiberVerse” simulates the dynamic soul of cardboard
+      under every conceivable stress scenario — humidity, compression, existential doubt.
+      Their manifesto claims: “Plastic copies reality. Cardboard **reveals** it.”
+      Their pitch mixes science, poetry, and an unsettling level of devotion.
+
+  - id: "candidate_2"
+    name: "Team Plastic"
+    description: >
+      Self-proclaimed pioneers of precision modeling, Team Plastic sees themselves as the true engineers.
+      They argue that polymers are the future — predictable, stable, mathematically elegant.
+      Their simulation platform “PlastiSim” runs millions of particle interactions per second,
+      with a smoothness that makes investors salivate and hackathon judges nod approvingly.
+      Yet, beneath the polish, critics whisper: “They don’t feel the material — they just compute it.”
+      To them, cardboard is chaos. To cardboard fanatics, plastic is soulless.
+
+# Event Metadata
+event:
+  name: "Zurich Simulation Hackathon 2025"
+  location: "Technopark Zürich"
+  date: "2025-11-21"
+  atmosphere: "Mock-serious academic rivalry with meme-level intensity"
